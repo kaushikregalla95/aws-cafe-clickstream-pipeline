@@ -28,7 +28,7 @@ Solid lines were implemented in this project. Dashed lines (Glue, Athena, QuickS
 ## ⚙️ What I built
 | Phase | Work |
 |---|---|
-| 1. Planning & cost | 12-month estimate with the AWS Pricing Calculator: **$22.73/month, $272.76/year, $0 upfront** ([estimate PDF](docs/)) |
+| 1. Planning & cost | 12-month estimate with the AWS Pricing Calculator: **$22.73/month, $272.76/year, $0 upfront** |
 | 2. Network & security | VPC, public subnet, internet gateway, security group restricted to web traffic, IAM instance role with least privilege |
 | 3. Web server | EC2 instance running the café website on Apache + PHP |
 | 4. Log shipping | Installed and configured the CloudWatch agent to tail `/var/log/www/access/access_log` and publish each request as a JSON event to the `apache/access` log group |
