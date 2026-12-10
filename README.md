@@ -23,7 +23,7 @@ flowchart LR
     GL -.-> ATH[Amazon Athena<br/>SQL]
     ATH -.-> QS[Amazon QuickSight]
 ```
-Solid lines were implemented in this project. Dashed lines (Glue, Athena, QuickSight) are the target design for SQL analysis of the S3 data lake.
+Full diagram: [Cafe_Clickstream_Architecture_Diagram.pdf](Cafe_Clickstream_Architecture_Diagram.pdf). Solid lines were implemented in this project. Dashed lines (Glue, Athena, QuickSight) are the target design for SQL analysis of the S3 data lake.
 
 ## ⚙️ What I built
 | Phase | Work |
@@ -60,6 +60,8 @@ All queries are in [`queries/cloudwatch_logs_insights.md`](queries/cloudwatch_lo
 | Amazon S3 | ~1 GB Standard storage + requests | $0.05 | $0.60 |
 | IAM, VPC, subnet, IGW, security group | No charge | $0.00 | $0.00 |
 | **Total** | | **$22.73** | **$272.76** |
+
+Full AWS Pricing Calculator export: [Cost_Estimate.pdf](Cost_Estimate.pdf)
 
 ## 🛠️ Tech stack
 AWS EC2 · Amazon CloudWatch Logs & Logs Insights · CloudWatch Agent · CloudWatch Dashboards · Amazon S3 · VPC · IAM · AWS CLI · AWS Pricing Calculator · Linux · Apache · PHP
